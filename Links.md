@@ -7,3 +7,10 @@ Saibaba   Vinayakaya namaha!
 * https://msdn.microsoft.com/en-us/library/ee658117.aspx
 * http://pubs.opengroup.org/architecture/togaf8-doc/arch/chap28.html
 * http://www.oreilly.com/programming/free/files/software-architecture-patterns.pdf
+
+#### Unix Philosophy
+
+* https://en.wikipedia.org/wiki/Unix_philosophy
+* http://www.catb.org/esr/writings/taoup/html/ch01s06.html
+* http://harmful.cat-v.org/cat-v/unix_prog_design.pdf
+
