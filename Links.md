@@ -32,7 +32,7 @@ Based on the https://en.wikipedia.org/wiki/List_of_software_architecture_styles_
 ##### REST
 * https://en.wikipedia.org/wiki/Pipeline_(software)
 
-#### Pipeline
+##### Pipeline
 * https://en.wikipedia.org/wiki/Pipeline_(software)
 
 ##### Message Oriented
