@@ -1,4 +1,4 @@
-An image that captured my heart and will always remain in front of my eyes is the [cover of the book - The Art of Unix Programming](https://en.wikipedia.org/wiki/The_Art_of_Unix_Programming#/media/File:The_Art_of_Unix_Programming.jpg)
+An image that has captured my heart and will always remain in front of my eyes is the [cover of the book - The Art of Unix Programming](https://en.wikipedia.org/wiki/The_Art_of_Unix_Programming#/media/File:The_Art_of_Unix_Programming.jpg)
 
 It's so beautiful.
 
@@ -8,7 +8,7 @@ LOVE.
 
 Software as a craft, that programmers/developers/engineers/coders whatever name you want to give them, that they need a master to learn from, that everyone ought to take apprenticeship, is a thought process, a philosophy.
 
-Again, there are people who are rebels, who think differently, like Dan North. The legend who introduced [BDD](http://dannorth.net/introducing-bdd/). [They question the thought](http://dannorth.net/2011/01/11/programming-is-not-a-craft/). Dan North thinks of delivering software and doing it [quick](http://dannorth.net/courses/software-faster/).
+Again, there are people who are rebels, who think differently, like Dan North. The legend who introduced [BDD](http://dannorth.net/introducing-bdd/). They [question](http://dannorth.net/2011/01/11/programming-is-not-a-craft/) the thought and idea of software craftsmanship. Dan North thinks of delivering software and doing it [quick](http://dannorth.net/courses/software-faster/).
 
 Whatever it might be, it all comes down to `Software`. The thing that earns daily bread. 
 
