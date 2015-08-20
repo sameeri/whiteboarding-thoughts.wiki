@@ -1,6 +1,10 @@
 Saibaba   Vinayakaya namaha!
 -------   ------------------
 
+#### Software Architecture
+
+* https://msdn.microsoft.com/en-us/library/ee658093.aspx
+
 #### Architectural Patterns
 
 * http://martinfowler.com/eaaCatalog/
