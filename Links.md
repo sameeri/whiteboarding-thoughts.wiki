@@ -71,6 +71,11 @@ Based on the https://en.wikipedia.org/wiki/List_of_software_architecture_styles_
 
 * https://en.wikipedia.org/wiki/Extreme_programming_practices
 
+#### Programming Paradims
+
+* https://www.info.ucl.ac.be/~pvr/VanRoyChapter.pdf
+* https://en.wikipedia.org/wiki/Comparison_of_programming_paradigms
+
 #### Clean Code
 
 * http://www.planetgeek.ch/wp-content/uploads/2013/06/Clean-Code-V2.pdf
@@ -79,6 +84,8 @@ Based on the https://en.wikipedia.org/wiki/List_of_software_architecture_styles_
 
 * http://www.industriallogic.com/wp-content/uploads/2005/09/smellstorefactorings.pdf
 
-#### CSS 
+
+
+#### Structuring CSS 
 
 * https://smacss.com/
