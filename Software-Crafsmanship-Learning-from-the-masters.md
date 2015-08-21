@@ -26,4 +26,5 @@ How to make things simple? How do you try to solve a complex problem? How do you
 
 If a lot of energy is not spent on answering questions like these, thinking about these questions, we would not have the philosophies of Object Oriented Design, Agile, XP practices, Behavior Drive Development, Domain Driven Design, Model View Controller & the myriad of ideologies and approaches.
 
+Learning is a journey! To continuously learn is a passion of my heart, that i would like to follow. Always. There's always something new to learn. I feel like a kid. Writing software is my daily routine. How to improve myself, and how to learn from the masters and follow their insights remain.
 
