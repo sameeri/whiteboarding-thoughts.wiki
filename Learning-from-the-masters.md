@@ -1,4 +1,4 @@
-An image that has captured my heart and will always remain in front of my eyes is the [cover of the book - The Art of Unix Programming](https://en.wikipedia.org/wiki/The_Art_of_Unix_Programming#/media/File:The_Art_of_Unix_Programming.jpg)
+An image that has captured my heart and will always remain in front of my eyes is the [cover of the book - The Art of Unix Programming](https://en.wikipedia.org/wiki/The_Art_of_Unix_Programming)
 
 It's so beautiful.
 
