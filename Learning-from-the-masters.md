@@ -69,6 +69,10 @@ And more books on certain ideas, concepts, principles and practices.
 
 * http://www.manning.com/adzic/
 
+And some that relate to programming
 
+* http://www.amazon.com/Practice-Programming-Addison-Wesley-Professional-Computing/dp/020161586X/ref=pd_sim_14_4?ie=UTF8&refRID=1TN7SW1X2MWC1EJXHD4G
 
+* http://www.amazon.com/Programming-Addison-Wesley-Professional-Computng-Series/dp/0131429019
 
+* http://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043/ref=sr_1_1?s=books&ie=UTF8&qid=1440129843&sr=1-1&keywords=donald+knuth+the+art+of+computer+programming
