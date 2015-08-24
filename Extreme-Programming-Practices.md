@@ -4,7 +4,7 @@
 
 #### History
 
-* [Chrysler Comprehensive Compensation System C3](https://en.wikipedia.org/wiki/Chrysler_Comprehensive_Compensation_System) project takes shape.
+* [Chrysler Comprehensive Compensation System aka the C3 project](https://en.wikipedia.org/wiki/Chrysler_Comprehensive_Compensation_System) takes shape.
 * Goal : Determine the best way to use object technologies.
 * Using the payroll systems at Chrysler as the object of research.
 * Smalltalk as the language and GemStone as the data access layer.
