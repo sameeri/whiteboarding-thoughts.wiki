@@ -6,8 +6,8 @@
 
 * [Chrysler Comprehensive Compensation System aka the C3 project](https://en.wikipedia.org/wiki/Chrysler_Comprehensive_Compensation_System) takes shape.
 * Goal : Determine the best way to use object technologies.
-* Using the payroll systems at Chrysler as the object of research.
-* Smalltalk as the language and GemStone as the data access layer.
+* Use the payroll systems at Chrysler as the object of research.
+* Use Smalltalk as the language and GemStone as the data access layer.
 * Bring in Kent Beck, a prominent Smalltalk practitioner, to do performance tuning on the system.
 * His role expands as he notes several problems they were having with their development process.
 * Beck takes this opportunity to propose and implement some changes in their practices based on his work with his frequent collaborator, Ward Cunningham.
