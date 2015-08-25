@@ -4,15 +4,17 @@
 
 #### History
 
-* [Chrysler Comprehensive Compensation System aka the C3 project](https://en.wikipedia.org/wiki/Chrysler_Comprehensive_Compensation_System) takes shape.
+* [Chrysler Comprehensive Compensation System aka the C3 project](https://en.wikipedia.org/wiki/Chrysler_Comprehensive_Compensation_System) takes shape. (1993)
 * Goal : Determine the best way to use object technologies.
 * Use the payroll systems at Chrysler as the object of research.
 * Use Smalltalk as the language and GemStone as the data access layer.
-* Bring in Kent Beck, a prominent Smalltalk practitioner, to do performance tuning on the system.
+* Bring in Kent Beck, a prominent Smalltalk practitioner, to do performance tuning on the system. (1996)
 * His role expands as he notes several problems they were having with their development process.
 * Beck takes this opportunity to propose and implement some changes in their practices based on his work with his frequent collaborator, Ward Cunningham.
 * Beck invites Ron Jeffries to the project to help develop and refine these methods. 
 * Jeffries thereafter acts as a coach to instill the practices as habits in the C3 team.
+* Information about the principles and practices behind XP are disseminated to the wider world through discussions on the original wiki, Cunningham's WikiWikiWeb.
+* Kent Beck publishes book `Extreme Programming Explained`, (1999)
 
 #### Keywords
 
@@ -58,9 +60,14 @@ Other elements of extreme programming include: programming in pairs or doing ext
 * Avoid developing features until they are needed
 * Small releases
 * Continuous Integration
+
+##### Team things
+
 * Whole team, collective ownership, sustainable pace
 * Expect customers requirements to change
 * Frequent communication between customers & developers
+* Iteration, Release planning
+* Stand up meetings
 
 #### 29 Rules of Extreme programming
 
