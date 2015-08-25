@@ -26,14 +26,14 @@
 * Introduce checkpoints
 * Adopt new requirements from the customer
 
-#### FOUR Key Activities
+#### 4 Key Activities
 
-* Listening
-* Desiging
 * Coding
 * Testing
+* Listening
+* Designing
 
-#### FIVE Key Values
+#### 5 Key Values
 
 * Communication
 * Feedback
