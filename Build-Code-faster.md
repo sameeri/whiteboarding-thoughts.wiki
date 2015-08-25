@@ -1,1 +1,5 @@
-### Build code faster
+### How to build code faster?
+
+#### Developer bottlenecks
+
+* 
