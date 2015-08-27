@@ -20,10 +20,16 @@ Saibaba Vinayakaya Namaha!
 * Interface Segregation Principle
 * Dependency Inversion Principle
 
-###### Responsibility oriented principles
+###### Responsibility oriented Principles
 
 * Separation of Concerns
 * Single Responsibility Principle
+
+###### Service based Principles
+
+* Depend on interfaces, rather than implementations
+* Depend on services
+* Keep services simple, single responsible
 
 ###### Special Prinicples
 
