@@ -1,4 +1,4 @@
-##### Architectural
+#### Architectural
 
 Based on the https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
