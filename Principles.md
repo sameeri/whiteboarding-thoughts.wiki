@@ -3,9 +3,9 @@ Saibaba Vinayakaya Namaha!
 
 ###### High level/Key/Basic
 
-* KISS
-* DRY
-* YAGNI
+* KISS - Keep It Simple Stupid
+* DRY - Don't Repeat Yourself
+* YAGNI - You ain't gonna need it
 
 ###### Code centric
 
