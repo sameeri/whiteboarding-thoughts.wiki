@@ -39,4 +39,4 @@ In my opinion, all the above fall into one the categories. But it all starts wit
 * Also, if we place a solid framework, foundation in place, then we can implement ideas quicker.
 * The challenge is to come up with such a framework/foundation.
 * The team should also be fully aware of the importance of the workflow, and should be committed, disciplined.
-* Passion, Motivation & Energy are key factors.
+* Passion, Motivation, Discipline & Energy are key factors.
