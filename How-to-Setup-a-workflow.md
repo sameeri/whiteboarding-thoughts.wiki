@@ -26,7 +26,18 @@ Based on the answers provided,
 * The `stack` that we define should be considered as a `rack`. Any and every component of the stack(the choice of tool) should be replaceable by something better.  
 * This workflow needs to be transparent and `taught` to new engineers.
 
-A good team understands why these practices are valuable and how the tools assist us. Everyone would ideally be able to provide their energy in positive ways! They would be proud of these practices and complement one another in the daily adventures of building software.
+#### Advantages
+
+* A good team understands why these practices are valuable and how the tools assist us. 
+* Everyone would ideally be able to provide their energy in positive ways! 
+* They would be proud of these practices and complement one another in the daily adventures of building software.
+* Focusing on the problem at hand becomes easy instead of always asking the same questions such as 
+  * How do we write code
+  * How do we write tests
+  * Why this code block is here and why not there.. 
+  * Why are we doing this and not that?
+* Productivity should ideally increase.
+* Energy would be spent on improvements.
 
 Love,
 Sameeri
