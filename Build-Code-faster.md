@@ -1,4 +1,4 @@
-`Build Code Faster`
+`How to Build Code Faster?`
 
 In the Lean Startup methodology cycle, the first step is to `Build` off an `Idea`. And not just Build, but Build Code & do it Fast.
 
