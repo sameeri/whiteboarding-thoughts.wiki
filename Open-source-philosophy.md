@@ -4,3 +4,22 @@ I have always been inspired by Github and the Open Source community. A lot of co
 
 ### Resources
 
+#### Kent C. Dodds
+
+##### Courses
+
+* [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github)
+
+* [How to Write an Open Source JavaScript Library](https://egghead.io/series/how-to-write-an-open-source-javascript-library)
+
+##### Videos
+
+* [Angular formly - How to contribute](https://www.youtube.com/watch?v=QOchwBm9W-g&index=5&list=PLV5CVI1eNcJi7lVVIuNyRhEuck1Z007BH)
+
+##### Posts
+
+* [Get Started Contributing to JavaScript Open Source](https://egghead.io/articles/get-started-contributing-to-javascript-open-source)
+
+* [First timers only - A suggestion to Open Source project maintainers…](https://medium.com/@kentcdodds/first-timers-only-78281ea47455#.3ipcqfnc0)
+
+
