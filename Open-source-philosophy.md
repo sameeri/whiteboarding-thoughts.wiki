@@ -4,6 +4,9 @@ I have always been inspired by Github and the Open Source community. A lot of co
 
 ### Resources
 
+#### Up for Grabs
+http://up-for-grabs.net/#/
+
 #### Kent C. Dodds
 
 ##### Courses
