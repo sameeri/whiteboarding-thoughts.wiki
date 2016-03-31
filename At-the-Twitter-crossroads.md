@@ -1,0 +1,11 @@
+### Who should i follow? 
+
+I have had a twitter account for sometime now. First, i was unhappy that `@sameeri` was taken by someone else. So i took @SMarryboyina. I have never tweeted about anything nor followed anyone/anything before. Maybe i was socially shy. At all these conferences, people would say `i am @soandso on Twitter`and it would look cool. And then i would always hear from conversation eavesdropping, `Oh, did you see what he/she tweeted?` and i would be like `Oh my goodness, these guys are amazing able to keep up with everything`. 
+
+Before today, i would have this question : `But, Who should i follow?` And i would halt there. It became very evident last night as i was thinking about the people behind the ideas & implementations of `React`, `Flux`, `Redux` & the various implementations of `Flux`. I was like, `Yeah, i need to keep up with this new stack, how should i do it.` And the answer glared at me in the react docs. Bill Fisher was linked to his twitter account in the docs and i saw his tweets and my bulb went on and said, `Just follow the thought leaders & the gurus`.
+
+And so i quickly recovered my password (it turned out to be so bad :P) and started following these [people]().
+
+Finally this had ended today. :) I have started following some. I have come to understand that Twitter is a great medium to keep up with the continuous energy! :) The goal is not to be social. Its to learn & share! And that change of goal has made my wings open. And now, its time to rock it up! BabyStep 1.
+
+
