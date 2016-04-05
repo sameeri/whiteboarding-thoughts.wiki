@@ -39,7 +39,9 @@ Learn R & Data Science.
 
 Learn about the Cloud from Rackspace. Keyword: `-AS-A-SERVICE-`.
 
-#### Freedom
+#### Freedom - Open Online Courses
+
+And they are Massive! :) If you ever encounter the term `MOOC`, that is what it stands for. `Massive Open Online Courses`. Learn from some of the best universities & programs on the planet. Khan Academy is different but it is Amazing! 
 
 ##### [Coursera](https://www.coursera.org/)
 ##### [Khan Academy](https://www.khanacademy.org/)
