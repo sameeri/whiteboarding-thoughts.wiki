@@ -1,7 +1,7 @@
 Saibaba Vinayakaya Namaha!
 ---------------------------
 
-There's a bunch of great learning resources out there. All very good. What is needed is a lot of discipline to start learning something & continue moving forward. This is my quick list of resources i would like to point someone to, in case they need to learn something. It also depends on the thing they are looking for to learn. 
+There's a bunch of great learning resources out there. All very good. What is needed is a lot of discipline to start learning something & continue moving forward. This is my quick list of resources i would like to point someone to, in case they need to learn something. It also depends on the thing they are looking for to learn. Also its my own little cheat list. 
 
 ### Online Courses & Programs
 
