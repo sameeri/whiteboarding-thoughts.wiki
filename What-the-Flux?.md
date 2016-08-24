@@ -5,7 +5,7 @@ July 2015 - November 2015
 -----------
 
 * We set out to create a new project code named Dandelion at Telogical.
-* Key Ideas :  [Card Architecture](), [Componentization](), [Microservices]().
+* Key Ideas :  [Card Architecture](http://cardstack.io/)(http://blogs.windriver.com/koning/2006/09/components.html), [Componentization](), [Modularization](https://en.wikipedia.org/wiki/Modular_programming),[Microservices](http://martinfowler.com/articles/microservices.html).
 * Stack: Current Telogical JS stack. Node, Express, Angular
 * Patterns & practices: The usual stuff. Tests, E2E tests, Pairing
 * Team Capacity: 6
@@ -48,7 +48,12 @@ January 2016 - February 2016
   * Like with every change, with every "new" thing, there's a small bit of uncertainty.
   * There are fears & apprehensions.
 * Timeline: We need to re-do all the apps developed so far in React & Material-UI.
-* Me: I am happy. All new stuff. Yay! With React as the key.
+* Me: I am happy.Time to learn new stuff. Yay! With React as the key. 
+
+
+### Architecture
+
+Angular proclaimed MVC on the client side. Well, kinda. MV* or bring your own MV-whatever. What Angular brought to the community was principles, concepts.
 
 
 
