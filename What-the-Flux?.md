@@ -31,20 +31,26 @@ November 2015 - January 2016
 January 2016 - February 2016
 -----------
 
-* I am back from my vacation. Hear big change ideas from Team.
-* Reasons for unhappiness: Product team not happy with many things with look & feel, consistency.
-* Option: Rewrite the whole application suite entirely in a new framework.
+* I am back from my vacation. 
+* Hear big change ideas from Team.
+* Product team not happy with many things with look & feel, consistency.
+* So rewrite the whole application suite entirely in a new framework.
 * Choices: Angular 2 vs React
 * Winner: React & Material-UI
 * Reasons for picking React, Material-UI : Multiple. 
   * React is fast. We needed something fast.
   * Material-UI is react based components.
   * Material design gives us the standard we were missing.
-* Opinions: Everyone seems to have a different opinion. Leads seemed to have disagreements.
+* Opinions: 
+  * Everyone seems to have a different opinion. 
+  * Leads seemed to have disagreements.
 * Initial Fears: 
   * Like with every change, with every "new" thing, there's a small bit of uncertainty.
   * There are fears & apprehensions.
 * Timeline: We need to re-do all the apps developed so far in React & Material-UI.
-* Me: I am happy. 
+* Me: I am happy. All new stuff. Yay! With React as the key.
+
+
+
 
 
