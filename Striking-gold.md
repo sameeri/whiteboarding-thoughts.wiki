@@ -4,7 +4,11 @@ I quickly searched for this book. Amazon found many used books priced at `$0.1 `
 
 And magically i meet this site https://openlibrary.org/books/OL1722732M/Inside_Windows_NT
 
-Never heard about it. So i say hello. Register with them and voila, I have access to this amazing interface to read the book online. I am thoroughly impressed.
+Never heard about it. So i say hello. Register with them and voila, I have access to this amazing interface to read the book online. I am thoroughly impressed with the interface.
+
+My magical journey through the rabbit hole had just begun. 
+
+I was still thinking why i should even be here. This is old. Windows NT 3. Released in 93. I might be better off reading Windows Internals 6. Broken apart into two volumes. And then,
 
 I read the Foreword by `Dave Cutler`, the head of the Windows NT OS design team and read the preface and i am like 
 
@@ -12,9 +16,11 @@ I read the Foreword by `Dave Cutler`, the head of the Windows NT OS design team 
 
 And mark my words.
 
-The first chapter walks us through the minds and ideas of the Windows NT design team. Their goals, decisions and approaches. It describes their thought processes and whenever i meet literature which walks down that lane, i am highly indebted. 
+In the first chapter, Helen walks us through the minds and ideas of the Windows NT design team. Their goals, decisions and approaches. It describes their thought processes and whenever i meet literature which walks down that lane, i am highly indebted. 
 
-It is indeed easy to document APIs, systems, and their roles and descriptions.
+Why?
+
+Well, It is indeed easy to document APIs, systems, and their roles and descriptions. And then read these, and use them.
 
 But it is very difficult to describe how people think and `WHY` they have done the things they have done.
 
@@ -38,7 +44,7 @@ So that clean code is a characteristic of the whole system at hand.
 
 This is hard to achieve. Because the people who set out designing systems & then building them, have things in their heads. It is not exposed. 
 
-Sometimes curious cats like myself might be put off. Saying, `oh that's not important`. Well, It is important. First to understand. And secondly to learn. Learn from their thoughts and approaches. So one day, maybe I would build such a system and then look at their thoughts and compare with mine. Make some of their mistakes. And then some of my own.
+Sometimes curious cats like myself might be put off. Saying, `oh that's not important`. Well, It is important. First to understand. And secondly to learn. Learn from their thoughts and approaches. So one day, maybe I would build such a system and then look at their thoughts and compare with mine. Make some of their mistakes. And then some of my own. And then lose sleep over how to make things better and more beautiful.
 
 The Inside Windows NT book just does this. I had to record my thoughts down. It is so beautiful. It describes many key software development concepts and it makes me happy to look at the OS as yet another piece of software. Albeit complex. 
 And get a glimpse of their minds. The design team's.
